@@ -40,6 +40,7 @@ class HealthGUI:
             ("삭제", self._delete_record),
             ("검색", self._search_records),
             ("전체 보기", self._show_all_records),
+            ("평균", self._show_average),
         ]
         for text, action in buttons:
             ttk.Button(button_frame, text=text, command=action).pack(
@@ -223,6 +224,18 @@ class HealthGUI:
     def _show_all_records(self):
         """전체 건강정보를 표에 표시합니다."""
         self._show_records(self.manager.get_all())
+
+    def _show_average(self):
+        """등록된 모든 사용자 건강정보의 평균을 보여줍니다."""
+        statistics = self.manager.get_statistics()
+
+        message = (
+            f"등록 인원: {statistics['count']}명\n"
+            f"평균 키: {statistics['height_avg']:.2f} cm\n"
+            f"평균 체중: {statistics['weight_avg']:.2f} kg\n"
+            f"평균 BMI: {statistics['bmi_avg']:.2f}"
+        )
+        messagebox.showinfo("평균 건강정보", message)
 
     def _show_records(self, records):
         """받은 레코드들을 표에 표시합니다."""
