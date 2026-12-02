@@ -60,6 +60,9 @@ class HealthGUI:
         ttk.Button(button_frame, text="저장", command=self._save_records).pack(
             side="left", padx=3
         )
+        ttk.Button(button_frame, text="불러오기", command=self._load_records).pack(
+            side="left", padx=3
+        )
 
         self.columns = [
             "id",
