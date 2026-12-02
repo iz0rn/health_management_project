@@ -5,7 +5,7 @@
 # - 목적: 처음 배우는 학생도 이해하기 쉬운 건강관리 GUI 작성
 # - 프롬프트: "health_gut.py 대학생 1학년이 만든 수준으로 다시 만들어줘"
 # - 사용자: 김민재
-# - 사용일: 2026-12-02
+# - 사용일: 2026-11-30
 
 import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk

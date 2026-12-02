@@ -105,7 +105,7 @@
 ```text
 health_management_project/          # 프로젝트 루트 디렉토리
 ├── README.md                       # 프로젝트 소개, 실행 방법, 팀원 역할 명시
-├── main.py                         # 프로그램 실행 진입점 (GUI 또는 메인 루프 실행)
+├── main.py                         # GUI 프로그램 실행 진입점
 ├── modules/                        # 소스 코드 모듈 디렉토리
 │   ├── __init__.py                 # 패키지 초기화 파일
 │   ├── health_db.py                # 모듈 1: 데이터 구조화(레코드) 및 파일 I/O (JSON, CSV, TXT, Pickle), 클래스(건강정보, 건강정보관리자), 파일입출력
@@ -119,6 +119,8 @@ health_management_project/          # 프로젝트 루트 디렉토리
 └── assets/                         # 보고서 캡처 이미지 및 문서 리소스
     └── result_screenshot.png       # 프로그램 실행 결과 캡처 화면
 ```
+
+GUI를 실행하려면 프로젝트 폴더에서 `python main.py`를 실행하세요.
 
 ---
 
